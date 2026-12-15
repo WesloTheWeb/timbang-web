@@ -1,0 +1,74 @@
+.hero {
+  display: grid;
+  gap: $space-12;
+  align-items: center;
+  width: 100%;
+  max-width: $bp-xl;
+  margin: 0 auto;
+  padding: $space-12 $space-6;
+
+  @media (min-width: $bp-lg) {
+    grid-template-columns: 1fr 1fr;
+    min-height: 70vh;
+  }
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: $space-6;
+}
+
+.status {
+  color: var(--color-text-muted);
+}
+
+.title {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.lede {
+  max-width: 40rem;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-4;
+}
+
+%button {
+  display: inline-flex;
+  align-items: center;
+  padding: $space-3 $space-6;
+  font-size: 1.125rem;
+  font-weight: 500;
+  border-radius: $radius-md;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.primaryButton {
+  @extend %button;
+  color: var(--color-on-primary);
+  background: var(--color-primary);
+
+  &:hover {
+    background: var(--color-primary-hover);
+  }
+}
+
+.secondaryButton {
+  @extend %button;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+
+  &:hover {
+    border-color: var(--color-text-muted);
+  }
+}

@@ -1,0 +1,19 @@
+.footer {
+  margin-top: auto; // pins to the bottom on short pages (body is flex column)
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: $space-4;
+  max-width: $bp-xl;
+  margin: 0 auto;
+  padding: $space-8 $space-6;
+}
+
+.link:hover {
+  color: var(--color-primary-text);
+}

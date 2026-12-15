@@ -1,27 +1,5 @@
-// Placeholder colors; move to --color-* tokens in globals.scss later.
-$page-bg: #2b2b2b;
-$page-text: #ffffff;
-$page-text-muted: #b3b3b3;
-
 .page {
   display: flex;
-  flex: 1; // fills the body below the navbar
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: $space-3;
-  padding: $space-6;
-  text-align: center;
-  background: $page-bg;
-}
-
-.title {
-  font-size: 2.5rem;
-  font-weight: 600;
-  color: $page-text;
-}
-
-.status {
-  font-size: 1.125rem;
-  color: $page-text-muted;
+  background: var(--color-bg);
 }

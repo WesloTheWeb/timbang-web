@@ -1,0 +1,121 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+  width: 100%;
+  max-width: 38rem;
+  justify-self: center;
+  padding: $space-8;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: $radius-lg;
+}
+
+.tabs {
+  display: flex;
+  gap: $space-2;
+  margin-bottom: $space-2;
+}
+
+.tab {
+  padding: $space-3 $space-4;
+  font: inherit;
+  font-size: 1.125rem;
+  color: var(--color-text-muted);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: $radius-md;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+
+  &:hover {
+    color: var(--color-text);
+  }
+}
+
+.tabActive {
+  color: var(--color-text);
+  background: var(--color-primary-soft);
+  border-color: var(--color-primary);
+}
+
+.target {
+  font-size: 1.125rem;
+  color: var(--color-text-muted);
+}
+
+// Money is the one place calamansi shows up.
+.price {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-accent-text);
+}
+
+.priceUnit {
+  margin-left: $space-2;
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.bar {
+  display: flex;
+  gap: 2px;
+  height: 12px;
+  overflow: hidden;
+  border-radius: $radius-sm;
+  background: var(--color-track);
+}
+
+.list {
+  list-style: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: auto 1fr 4rem 4rem;
+  gap: $space-3;
+  align-items: center;
+  padding: $space-3 0;
+  font-size: 1.125rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.amount {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.summary {
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+.note {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+// Ingredient tones (IngredientTone in interfaces/Landing.ts)
+.primary {
+  background: var(--color-primary);
+}
+
+.secondary {
+  background: var(--color-secondary);
+}
+
+.tertiary {
+  background: var(--color-primary-text);
+}
+
+.muted {
+  background: var(--color-text-muted);
+}

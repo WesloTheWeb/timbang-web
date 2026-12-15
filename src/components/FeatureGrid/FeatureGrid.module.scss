@@ -1,0 +1,41 @@
+.section {
+  border-top: 1px solid var(--color-border);
+  scroll-margin-top: 4rem; // keeps the heading clear of the sticky navbar
+}
+
+.inner {
+  max-width: $bp-xl;
+  margin: 0 auto;
+  padding: $space-12 $space-6;
+}
+
+.heading {
+  margin-bottom: $space-8;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  gap: $space-8;
+
+  @media (min-width: $bp-md) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.itemTitle {
+  margin-bottom: $space-3;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.number {
+  margin-right: $space-2;
+  color: var(--color-primary-text);
+}
+
+.description {
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}

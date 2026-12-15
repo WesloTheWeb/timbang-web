@@ -1,17 +1,19 @@
-// Placeholder colors; move to --color-* tokens in globals.scss later.
-$nav-bg: #111111;
-$nav-text: #ffffff;
-$nav-hover: #ffb366;
-
 .navbar {
   position: sticky;
   top: 0;
   z-index: $z-header;
   display: flex;
-  justify-content: flex-end; // links on the right
+  justify-content: space-between; // brand left, links right
   align-items: center;
   padding: $space-4 $space-6;
-  background: $nav-bg;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text);
 }
 
 .navList {
@@ -23,12 +25,12 @@ $nav-hover: #ffb366;
 }
 
 .navLink {
-  color: $nav-text;
+  color: var(--color-text);
   text-decoration: none;
   transition: color 0.15s ease;
 
   &:hover,
   &:focus-visible {
-    color: $nav-hover;
+    color: var(--color-primary-text);
   }
 }

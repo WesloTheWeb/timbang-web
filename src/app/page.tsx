@@ -1,12 +1,16 @@
+import Hero from "@/components/Hero/Hero";
+import FeatureGrid from "@/components/FeatureGrid/FeatureGrid";
+import { howItWorksSteps, useCases } from "@/config";
 import styles from "./page.module.scss";
 
-const { page, title, status } = styles;
+const { page } = styles;
 
 export default function Home() {
   return (
     <main className={page}>
-      <h1 className={title}>Coming Soon!</h1>
-      <p className={status}>Status: Active Development</p>
+      <Hero />
+      <FeatureGrid id="how-it-works" heading="How it works" items={howItWorksSteps} numbered />
+      <FeatureGrid heading="What it’s for" items={useCases} />
     </main>
   );
 }
