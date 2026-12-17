@@ -23,3 +23,11 @@ This is a learning project. The human writes the code.
 - Never read or print .env or .env.local.
 - Never call paid external APIs (LLMs, Kroger) or add keys for them.
 - Any relevant or key functions that has a large blast radius or effect, write a summary or add notes as comments. Do not wall of text it but just enough to provide context.
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->
